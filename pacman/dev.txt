@@ -49,6 +49,7 @@ pnpm
 php
 php-sqlite
 php-sodium
+php-gd
 composer
 
 # ISO build and test (iso/build.sh, iso/test-qemu.sh)
