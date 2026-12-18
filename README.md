@@ -1,7 +1,6 @@
 # Hashiru
 
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1ca9dccb-0e34-4998-9c63-8e4531aba1b6" />
-
+<img width="1400" height="788" alt="image" src="https://github.com/user-attachments/assets/461f8f89-560c-47fa-9ef1-6212cf5bd22d" />
 
 Hashiru (走る, "to run") is an opinionated Arch + Hyprland bootstrap. One repo
 installs the machine, then keeps owning its config.
